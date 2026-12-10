@@ -29,6 +29,11 @@ relevant checks. Respect user constraints; report failed fetches.
 
 ## Publish
 
+Base the title and description on the full diff against the target branch.
+Title the PR for its overall purpose, including after follow-up commits.
+In the description, explain why the change is needed, what it does, and
+how it was verified. Remove superseded details as the PR evolves.
+
 Check remote URLs before choosing where to push. Create or reuse the fork:
 
 ```bash
